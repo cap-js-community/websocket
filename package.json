@@ -58,13 +58,13 @@
     "@socket.io/redis-adapter": "^8.3.0",
     "@socket.io/redis-streams-adapter": "^0.3.1",
     "@vitest/eslint-plugin": "^1.6.28",
-    "@vitest/coverage-v8": "^5.1.0",
+    "@vitest/coverage-v8": "^5.1.1",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-n": "^18.5.0",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   },
   "license": "Apache-2.0",
   "repository": {
