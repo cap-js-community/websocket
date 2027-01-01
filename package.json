@@ -67,7 +67,7 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@sap/cds": ">=9"
+    "@sap/cds": ">=9.9.5"
   },
   "license": "Apache-2.0",
   "repository": {
